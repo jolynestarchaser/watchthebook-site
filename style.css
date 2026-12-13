@@ -1,0 +1,4 @@
+:root{--night:#16124A;--blue:#3B4FE0;--bone:#F1E6D2;--ember:#FF6A3D}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 30%,var(--blue),var(--night) 70%);color:var(--bone);font:17px/1.7 "Noto Sans Thai",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 24px}h1{font-size:30px;margin:16px 0 8px}h2{font-size:20px;margin:28px 0 4px}
+a{color:var(--bone)}a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}.logo{width:96px;height:96px;border-radius:50%}footer{margin-top:40px;font-size:14px;opacity:.8}
